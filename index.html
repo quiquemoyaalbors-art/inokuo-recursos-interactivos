@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>INOKUO FORMACIÓN · Recursos interactivos</title>
 <meta name="claude:search" content="Aplicación web de recursos interactivos de INOKUO FORMACIÓN para dos cursos: bienestar animal en el transporte de animales vivos y personal que trabaja con ganado porcino. El alumno elige el curso y resuelve prácticas en las que busca deficiencias sobre un dibujo, además de actividades de memory, unir con flechas, clasificar, ordenar pasos y preguntas de situación. Estilo verde y amarillo con ilustraciones planas.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#046342">
+<meta name="application-name" content="Inokuo Games">
+<meta name="apple-mobile-web-app-title" content="Inokuo Games">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icono-192.png">
 <link rel="stylesheet" href="estilos.css?v=3">
 </head>
 <body>
@@ -18,5 +26,6 @@
 <div id="modal" class="modal" hidden></div>
 <script src="datos.js?v=3"></script>
 <script src="app.js?v=3"></script>
+<script>if ('serviceWorker' in navigator && location.protocol === 'https:' && !document.documentElement.dataset.curso) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
 </body>
 </html>
